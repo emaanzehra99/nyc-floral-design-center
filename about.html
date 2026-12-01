@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8f3e9">
+  <title>Our Story | New York Floral Design Center</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="announcement-bar">
+    <p>Something beautiful is happening. <a href="offers.html">Explore this week's offers →</a></p>
+  </div>
+
+  <header class="site-header">
+    <a href="index.html" class="brand">
+      <span class="brand-icon">✿</span>
+      <span class="brand-text">New York Floral
+        <small>DESIGN CENTER</small>
+      </span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="about.html" class="active">Our Story</a>
+      <a href="products.html">Flowers</a>
+      <a href="offers.html">Special Offers</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="cart-button" id="cartToggle" aria-label="Open shopping cart">Bag <span id="cartCount">0</span></button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="about-hero page-hero">
+      <div class="page-hero-copy reveal">
+        <span class="eyebrow">A LITTLE ABOUT US</span>
+        <h1>We believe<br>in the power of<br><em>flowers.</em></h1>
+        <p>To make someone's day. To turn a room into a memory.
+          To say what you couldn't quite put into words.</p>
+      </div>
+      <div class="page-hero-image reveal">
+        <img src="https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?auto=format&fit=crop&w=1200&q=85" alt="Flowers in a floral studio">
+      </div>
+    </section>
+
+    <section class="about-intro section-pad">
+      <div class="about-intro-label reveal">
+        <span class="eyebrow">OUR PHILOSOPHY</span>
+        <span class="decorative-flower">✿</span>
+      </div>
+      <div class="about-intro-text reveal">
+        <h2>Flowers aren't just for the <em>big days.</em></h2>
+        <p>
+          We believe you don't need a reason to make anyone smile.
+          A bouquet can be a celebration, a quiet thank-you, a fresh start,
+          or simply something lovely to come home to.
+        </p>
+        <p>
+          From everyday arrangements to weddings and celebrations,
+          our floral world is built around making it easier to give
+          something that feels personal. We work with different flowers,
+          textures and styles to bring your ideas to life.
+        </p>
+      </div>
+    </section>
+
+    <section class="about-image-band">
+      <img src="https://images.unsplash.com/photo-1487530811176-3780de880c2d?auto=format&fit=crop&w=1800&q=85" alt="Beautiful colorful flowers">
+      <div class="about-image-overlay">
+        <span class="eyebrow">A FLOWER FOR EVERY FEELING</span>
+        <h2>It's the thought.<br><em>It's the flowers.<br>It's both.</em></h2>
+      </div>
+    </section>
+
+    <section class="values-section section-pad">
+      <div class="section-heading reveal">
+        <span class="eyebrow">WHAT MATTERS TO US</span>
+        <h2>Our kind of<br><em>flower philosophy.</em></h2>
+      </div>
+      <div class="values-grid">
+        <article class="value-card reveal">
+          <span class="value-number">01</span>
+          <h3>Make it personal.</h3>
+          <p>Flowers should feel like the person receiving them. Thoughtful, colorful, and never just an afterthought.</p>
+        </article>
+        <article class="value-card reveal">
+          <span class="value-number">02</span>
+          <h3>Play with beauty.</h3>
+          <p>Different colors, different textures, different moods. There's no single way to make an arrangement beautiful.</p>
+        </article>
+        <article class="value-card reveal">
+          <span class="value-number">03</span>
+          <h3>Show up for the moments.</h3>
+          <p>The celebrations, the milestones, and those ordinary days that deserve something extraordinary.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="about-process section-pad">
+      <div class="process-image reveal">
+        <img src="https://images.unsplash.com/photo-1526045478516-99145907023c?auto=format&fit=crop&w=1000&q=85" alt="Florist working on bouquet">
+      </div>
+      <div class="process-copy reveal">
+        <span class="eyebrow">FROM IDEA TO ARRANGEMENT</span>
+        <h2>You've got the occasion.<br><em>We'll help with the flowers.</em></h2>
+        <p>Tell us what you have in mind. Maybe you know the colors, maybe you know the person, or maybe you just know that something floral would make it better.</p>
+        <p>We work across different styles and occasions, from romantic bouquets to event and wedding arrangements.</p>
+        <a href="products.html" class="btn btn-primary">Explore the flowers ↗</a>
+      </div>
+    </section>
+
+    <section class="final-cta">
+      <div class="final-cta-inner reveal">
+        <span class="eyebrow">YOUR NEXT FLOWER MOMENT</span>
+        <h2>Let's make<br><em>something beautiful.</em></h2>
+        <a href="products.html" class="btn btn-light">Explore the collection ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-header"><h2>Your flower bag</h2><button id="cartClose" aria-label="Close cart">×</button></div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="cart-total"><span>Total</span><strong id="cartTotal">$0.00</strong></div>
+      <button class="btn btn-primary cart-checkout" id="checkoutBtn">CONTINUE</button>
+      <p class="cart-disclaimer">Demo cart. Checkout is not connected.</p>
+    </div>
+  </aside>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="brand brand-footer"><span class="brand-icon">✿</span><span class="brand-text">New York Floral<small>DESIGN CENTER</small></span></a>
+        <p>Flowers for the moments that make life life.</p>
+      </div>
+      <div class="footer-links">
+        <div><h4>Explore</h4><a href="index.html">Home</a><a href="about.html">Our Story</a><a href="products.html">Flowers</a><a href="offers.html">Offers</a></div>
+        <div><h4>Find us</h4><p>1510 Ocean Parkway<br>Suite C11, Brooklyn, NY 11230</p><a href="https://maps.google.com/?q=1510+Ocean+Parkway+suite+c11+Brooklyn+NY+11230" target="_blank" rel="noopener">Get directions ↗</a></div>
+        <div><h4>Let's talk flowers</h4><p>Weddings, celebrations,<br>and everything in between.</p><a href="mailto:hello@example.com">Email our studio ↗</a></div>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 New York Floral Design Center</span><span>Made with a little love & lots of flowers ✿</span></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

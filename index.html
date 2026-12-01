@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Flowers for the big moments, the little moments, and the ones you didn't plan. Discover New York Floral Design Center.">
+    <meta name="theme-color" content="#f8f3e9">
+    <title>New York Floral Design Center | Flowers For Every Moment</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Announcement -->
+    <div class="announcement-bar">
+        <p>Something beautiful is happening. <a href="offers.html">Explore this week's offers →</a></p>
+    </div>
+
+    <!-- Navigation -->
+    <header class="site-header">
+        <a href="index.html" class="brand">
+            <span class="brand-icon">✿</span>
+            <span class="brand-text">New York Floral
+                <small>DESIGN CENTER</small>
+            </span>
+        </a>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html" class="active">Home</a>
+            <a href="about.html">Our Story</a>
+            <a href="products.html">Flowers</a>
+            <a href="offers.html">Special Offers</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button class="cart-button" id="cartToggle" aria-label="Open shopping cart">
+                Bag <span id="cartCount">0</span>
+            </button>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+                <span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Sale Popup -->
+    <div class="sale-popup" id="salePopup">
+        <button class="popup-close" id="popupClose" aria-label="Close popup">×</button>
+        <span class="popup-label">A LITTLE SOMETHING EXTRA</span>
+        <h2>Flowers.<br><em>And a little less on the bill.</em></h2>
+        <p>Discover handpicked arrangements at special introductory prices.</p>
+        <a href="offers.html" class="btn btn-dark">SEE THE OFFERS</a>
+    </div>
+    <div class="popup-overlay" id="popupOverlay"></div>
+
+    <!-- Hero -->
+    <main>
+        <section class="hero">
+            <div class="hero-copy reveal">
+                <span class="eyebrow">BROOKLYN, NEW YORK · FLOWERS WITH FEELING</span>
+                <h1>Some things<br>are better<br><em>in bloom.</em></h1>
+                <p class="hero-description">
+                    For the birthday you almost forgot. The love you can't quite put into words.
+                    And Tuesday, just because.
+                </p>
+                <div class="hero-buttons">
+                    <a href="products.html" class="btn btn-primary">Find your flowers ↗</a>
+                    <a href="about.html" class="text-link">Get to know us</a>
+                </div>
+                <div class="hero-footnote">
+                    <span>✳</span> Every arrangement deserves its own moment.
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-image-wrap">
+                    <img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=1200&q=85"
+                        alt="A vibrant bouquet of fresh colorful flowers" class="hero-image" loading="eager">
+                    <div class="hero-sticker">
+                        <span>Flowers for</span>
+                        <span>EVERY</span>
+                        <span>little moment ✿</span>
+                    </div>
+                    <div class="hero-caption">A little joy, delivered in petals.</div>
+                </div>
+        </section>
+
+        <!-- Categories -->
+        <section class="category-section section-pad">
+            <div class="section-heading reveal">
+                <span class="eyebrow">YOU DON'T NEED A REASON</span>
+                <h2>But if you have one,<br><em>we've got flowers.</em></h2>
+            </div>
+
+            <div class="category-grid">
+                <a class="category-card reveal" href="products.html?category=everyday">
+                    <img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=900&q=85"
+                        alt="Everyday flowers">
+                    <div class="category-content">
+                        <span>01</span>
+                        <h3>Just Because</h3>
+                        <p>For absolutely no reason at all.</p>
+                    </div>
+                </a>
+
+                <a class="category-card reveal" href="products.html?category=celebration">
+                    <img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=900&q=85"
+                        alt="Celebration bouquet">
+                    <div class="category-content">
+                        <span>02</span>
+                        <h3>Celebrations</h3>
+                        <p>Birthdays, milestones, happy tears.</p>
+                    </div>
+                </a>
+
+                <a class="category-card reveal" href="products.html?category=wedding">
+                    <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=85"
+                        alt="Wedding floral arrangement">
+                    <div class="category-content">
+                        <span>03</span>
+                        <h3>Weddings</h3>
+                        <p>Let's make your day unforgettable.</p>
+                    </div>
+                </a>
+
+                <a class="category-card reveal" href="products.html?category=sympathy">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7S3aq_yZ5Vh0iFF-Zz1Wtn97XSO6j_eudpu0iuWAcTw&s=10"
+                        alt="White floral arrangement">
+                    <div class="category-content">
+                        <span>04</span>
+                        <h3>Sympathy</h3>
+                        <p>When words need a little help.</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- Featured -->
+        <section class="featured-section section-pad">
+            <div class="featured-top reveal">
+                <div>
+                    <span class="eyebrow">THE CROWD FAVORITES</span>
+                    <h2>Flowers worth<br><em>coming back for.</em></h2>
+                </div>
+                <a href="products.html" class="text-link">See the whole collection →</a>
+            </div>
+
+            <div class="product-grid">
+                <article class="product-card reveal">
+                    <div class="product-image">
+                        <span class="product-tag">BESTSELLER</span>
+                        <img src="https://images.unsplash.com/photo-1563241527-3004b7be0ffd?auto=format&fit=crop&w=900&q=85"
+                            alt="The Sunday Bouquet">
+                        <button class="quick-add" data-add="Sunday Bouquet" data-price="65">ADD TO BAG +</button>
+                    </div>
+                    <div class="product-info">
+                        <h3>The Sunday Bouquet</h3>
+                        <p>Seasonal blooms · Soft & playful</p>
+                        <span class="price">$65</span>
+                    </div>
+                </article>
+
+                <article class="product-card reveal">
+                    <div class="product-image">
+                        <span class="product-tag">A LITTLE ROMANCE</span>
+                        <img src="https://images.unsplash.com/photo-1518895949257-7621c3c786d7?auto=format&fit=crop&w=900&q=85"
+                            alt="Velvet Romance Bouquet">
+                        <button class="quick-add" data-add="Velvet Romance" data-price="89">ADD TO BAG +</button>
+                    </div>
+                    <div class="product-info">
+                        <h3>Velvet Romance</h3>
+                        <p>Roses · A whole lot of love</p>
+                        <span class="price">$89</span>
+                    </div>
+                </article>
+
+                <article class="product-card reveal">
+                    <div class="product-image">
+                        <span class="product-tag">LIMITED OFFER</span>
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJ9Zgs7bJIY9NCaSZV3h9p3iLAu4FDU0tKokQci1wAog&s=10"
+                            alt="The Peach Edit">
+                        <button class="quick-add" data-add="The Peach Edit" data-price="55">ADD TO BAG +</button>
+                    </div>
+                    <div class="product-info">
+                        <h3>The Peach Edit</h3>
+                        <p>Peach & cream · Easy on the eyes</p>
+                        <span class="price"><span class="old-price">$72</span> $55</span>
+                    </div>
+                </article>
+
+                <article class="product-card reveal">
+                    <div class="product-image">
+                        <span class="product-tag">FOR YOUR HOME</span>
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwEnkH7zLGmR16GMeSZmuLtfAUPB6HMgGjjqG3eX5UYQ&s=10"
+                            alt="Garden Party arrangement">
+                        <button class="quick-add" data-add="Garden Party" data-price="110">ADD TO BAG +</button>
+                    </div>
+                    <div class="product-info">
+                        <h3>Garden Party</h3>
+                        <p>Wild-inspired · Full & fabulous</p>
+                        <span class="price">$110</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Story band -->
+        <section class="story-band">
+            <div class="story-image reveal">
+                <img src="https://images.unsplash.com/photo-1455659817273-f96807779a8a?auto=format&fit=crop&w=1000&q=85"
+                    alt="Florist preparing flowers">
+            </div>
+            <div class="story-content reveal">
+                <span class="eyebrow">NOT JUST FLOWERS. A FEELING.</span>
+                <h2>We think flowers<br>should be <em>easy.</em></h2>
+                <p>
+                    Picking the right flowers shouldn't feel like homework.
+                    Tell us what you're celebrating, who you're thinking of,
+                    or what you're trying to say. We'll help the petals do the talking.
+                </p>
+                <a href="about.html" class="btn btn-light">Meet our floral world ↗</a>
+            </div>
+        </section>
+
+        <!-- Offer strip -->
+        <section class="offer-strip">
+            <div class="offer-strip-inner">
+                <div>
+                    <span class="eyebrow">GOOD THINGS, GREAT PRICES</span>
+                    <h2>A little treat<br><em>for your flower habit.</em></h2>
+                </div>
+                <div>
+                    <p>Take a look at our seasonal favorites and special prices.</p>
+                    <a href="offers.html" class="btn btn-dark">Shop special offers →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonial-section section-pad">
+            <div class="section-heading reveal">
+                <span class="eyebrow">KIND WORDS</span>
+                <h2>Love is in the<br><em>little details.</em></h2>
+            </div>
+
+            <div class="testimonial-grid">
+                <article class="testimonial-card reveal">
+                    <div class="stars">★★★★★</div>
+                    <p>"The arrangement was even more beautiful than I imagined. The colors, the texture, everything. I
+                        didn't want to give it away!"</p>
+                    <span class="testimonial-name">A floral customer</span>
+                    <small>Brooklyn, NY</small>
+                </article>
+
+                <article class="testimonial-card reveal">
+                    <div class="stars">★★★★★</div>
+                    <p>"I wanted something that felt thoughtful, not just another bouquet. They completely understood
+                        what I was going for."</p>
+                    <span class="testimonial-name">A happy customer</span>
+                    <small>New York, NY</small>
+                </article>
+
+                <article class="testimonial-card reveal">
+                    <div class="stars">★★★★★</div>
+                    <p>"We talked through our wedding flowers and the entire experience felt so much easier. The flowers
+                        were such a lovely touch."</p>
+                    <span class="testimonial-name">A wedding customer</span>
+                    <small>Brooklyn, NY</small>
+                </article>
+            </div>
+            
+        </section>
+
+        <!-- CTA -->
+        <section class="final-cta">
+            <div class="final-cta-inner reveal">
+                <span class="eyebrow">THERE'S ALWAYS A REASON</span>
+                <h2>Let's put a little<br><em>color in someone's day.</em></h2>
+                <a href="products.html" class="btn btn-light">Find your bouquet ↗</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Cart drawer -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h2>Your flower bag</h2>
+            <button id="cartClose" aria-label="Close cart">×</button>
+        </div>
+        <div id="cartItems" class="cart-items"></div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <strong id="cartTotal">$0.00</strong>
+            </div>
+            <button class="btn btn-primary cart-checkout" id="checkoutBtn">CONTINUE</button>
+            <p class="cart-disclaimer">Demo cart. Checkout is not connected.</p>
+        </div>
+    </aside>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <a href="index.html" class="brand brand-footer">
+                    <span class="brand-icon">✿</span>
+                    <span class="brand-text">New York Floral
+                        <small>DESIGN CENTER</small>
+                    </span>
+                </a>
+                <p>Flowers for the moments that make life life.</p>
+            </div>
+
+            <div class="footer-links">
+                <div>
+                    <h4>Explore</h4>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">Our Story</a>
+                    <a href="products.html">Flowers</a>
+                    <a href="offers.html">Offers</a>
+                </div>
+                <div>
+                    <h4>Find us</h4>
+                    <p>1510 Ocean Parkway<br>Suite C11, Brooklyn, NY 11230</p>
+                    <a href="https://maps.google.com/?q=1510+Ocean+Parkway+suite+c11+Brooklyn+NY+11230" target="_blank"
+                        rel="noopener">Get directions ↗</a>
+                </div>
+                <div>
+                    <h4>Let's talk flowers</h4>
+                    <p>Weddings, celebrations,<br>and everything in between.</p>
+                    <a href="mailto:hello@example.com">Email our studio ↗</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 New York Floral Design Center</span>
+            <span>Made with a little love & lots of flowers ✿</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

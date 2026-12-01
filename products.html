@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8f3e9">
+  <title>Shop Flowers | New York Floral Design Center</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="announcement-bar">
+    <p>Something beautiful is happening. <a href="offers.html">Explore this week's offers →</a></p>
+  </div>
+
+  <header class="site-header">
+    <a href="index.html" class="brand"><span class="brand-icon">✿</span><span class="brand-text">New York Floral<small>DESIGN CENTER</small></span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a><a href="about.html">Our Story</a><a href="products.html" class="active">Flowers</a><a href="offers.html">Special Offers</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="cart-button" id="cartToggle" aria-label="Open shopping cart">Bag <span id="cartCount">0</span></button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="shop-hero page-hero">
+      <div class="page-hero-copy reveal">
+        <span class="eyebrow">THE FLOWER SHOP</span>
+        <h1>Pick your<br><em>pretty.</em></h1>
+        <p>From soft and sentimental to bold and bright.
+          Find the arrangement that says what you want it to say.</p>
+      </div>
+      <div class="page-hero-image reveal">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-BnvTl5WZRzxetEny2xgFVLmZ8Q2PmzsnE4utIqF7TQ&s=10" alt="Flower shop collection">
+      </div>
+    </section>
+
+    <section class="shop-section section-pad">
+      <div class="shop-toolbar">
+        <div>
+          <span class="eyebrow">MADE FOR EVERY MOMENT</span>
+          <h2>Our arrangements</h2>
+        </div>
+        <div class="filter-controls">
+          <label for="productFilter">Sort by</label>
+          <select id="productFilter">
+            <option value="all">All flowers</option>
+            <option value="everyday">Everyday</option>
+            <option value="celebration">Celebration</option>
+            <option value="wedding">Wedding</option>
+            <option value="sympathy">Sympathy</option>
+            <option value="sale">On sale</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="shop-product-grid" id="shopProducts">
+
+        <article class="product-card reveal" data-category="everyday">
+          <div class="product-image">
+            <span class="product-tag">BESTSELLER</span>
+            <img src="https://images.unsplash.com/photo-1563241527-3004b7be0ffd?auto=format&fit=crop&w=900&q=85" alt="Sunday Bouquet">
+            <button class="quick-add" data-add="Sunday Bouquet" data-price="65">ADD TO BAG +</button>
+          </div>
+          <div class="product-info"><h3>The Sunday Bouquet</h3><p>Seasonal blooms · Soft & playful</p><span class="price">$65</span></div>
+        </article>
+
+        <article class="product-card reveal" data-category="celebration">
+          <div class="product-image">
+            <span class="product-tag">CELEBRATE</span>
+            <img src="https://images.unsplash.com/photo-1518895949257-7621c3c786d7?auto=format&fit=crop&w=900&q=85" alt="Velvet Romance">
+            <button class="quick-add" data-add="Velvet Romance" data-price="89">ADD TO BAG +</button>
+          </div>
+          <div class="product-info"><h3>Velvet Romance</h3><p>Roses · A whole lot of love</p><span class="price">$89</span></div>
+        </article>
+
+        <article class="product-card reveal" data-category="everyday sale">
+          <div class="product-image">
+            <span class="product-tag sale-tag">-24%</span>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJ9Zgs7bJIY9NCaSZV3h9p3iLAu4FDU0tKokQci1wAog&s=10" alt="Peach Edit">
+            <button class="quick-add" data-add="The Peach Edit" data-price="55">ADD TO BAG +</button>
+          </div>
+          <div class="product-info"><h3>The Peach Edit</h3><p>Peach & cream · Easy on the eyes</p><span class="price"><span class="old-price">$72</span> $55</span></div>
+        </article>
+
+        <article class="product-card reveal" data-category="everyday">
+          <div class="product-image">
+            <span class="product-tag">FRESH FAVORITE</span>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTPXW0AHN-tp5laNW9fbZeJDtMRN9Sly9f01nckSU-1w&s=10" alt="Garden Party">
+            <button class="quick-add" data-add="Garden Party" data-price="110">ADD TO BAG +</button>
+          </div>
+          <div class="product-info"><h3>Garden Party</h3><p>Wild-inspired · Full & fabulous</p><span class="price">$110</span></div>
+        </article>
+
+        <article class="product-card reveal" data-category="celebration sale">
+          <div class="product-image">
+            <span class="product-tag sale-tag">-20%</span>
+            <img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=900&q=85" alt="Golden Hour">
+            <button class="quick-add" data-add="Golden Hour" data-price="68">ADD TO BAG +</button>
+          </div>
+          <div class="product-info"><h3>Golden Hour</h3><p>Bright blooms · A sunny surprise</p><span class="price"><span class="old-price">$85</span> $68</span></div>
+        </article>
+
+        <article class="product-card reveal" data-category="wedding">
+          <div class="product-image">
+            <span class="product-tag">EVENTS</span>
+            <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=85" alt="Wedding flowers">
+            <button class="quick-add" data-add="Wedding Flowers" data-price="250">ADD TO BAG +</button>
+          </div>
+          <div class="product-info"><h3>Wedding Flowers</h3><p>Custom floral design</p><span class="price">From $250</span></div>
+        </article>
+
+        <article class="product-card reveal" data-category="sympathy">
+          <div class="product-image">
+            <span class="product-tag">THOUGHTFUL</span>
+            <img src="https://images.unsplash.com/photo-1487530811176-3780de880c2d?auto=format&fit=crop&w=1800&q=85" alt="White floral arrangement">
+            <button class="quick-add" data-add="Quiet Grace" data-price="95">ADD TO BAG +</button>
+          </div>
+          <div class="product-info"><h3>Quiet Grace</h3><p>White blooms · Gentle & serene</p><span class="price">$95</span></div>
+        </article>
+
+        <article class="product-card reveal" data-category="everyday">
+          <div class="product-image">
+            <span class="product-tag">FOR YOUR HOME</span>
+            <img src="https://images.unsplash.com/photo-1455659817273-f96807779a8a?auto=format&fit=crop&w=900&q=85" alt="Wildflower arrangement">
+            <button class="quick-add" data-add="Wild Things" data-price="75">ADD TO BAG +</button>
+          </div>
+          <div class="product-info"><h3>Wild Things</h3><p>Wildflower-inspired · Unapologetic</p><span class="price">$75</span></div>
+        </article>
+
+      </div>
+
+      <p class="demo-note">Product names, pricing and availability shown here are illustrative for this concept. Confirm actual inventory and pricing with the business before publishing.</p>
+    </section>
+
+    <section class="custom-order-section">
+      <div class="custom-order-inner reveal">
+        <span class="eyebrow">HAVE SOMETHING ELSE IN MIND?</span>
+        <h2>Big ideas.<br><em>Custom flowers.</em></h2>
+        <p>Weddings, events, parties or an arrangement you can't quite find in the shop. Let's talk.</p>
+        <a href="mailto:hello@example.com" class="btn btn-light">Tell us what you're dreaming up ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-header"><h2>Your flower bag</h2><button id="cartClose" aria-label="Close cart">×</button></div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="cart-total"><span>Total</span><strong id="cartTotal">$0.00</strong></div>
+      <button class="btn btn-primary cart-checkout" id="checkoutBtn">CONTINUE</button>
+      <p class="cart-disclaimer">Demo cart. Checkout is not connected.</p>
+    </div>
+  </aside>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-brand"><a href="index.html" class="brand brand-footer"><span class="brand-icon">✿</span><span class="brand-text">New York Floral<small>DESIGN CENTER</small></span></a><p>Flowers for the moments that make life life.</p></div>
+      <div class="footer-links">
+        <div><h4>Explore</h4><a href="index.html">Home</a><a href="about.html">Our Story</a><a href="products.html">Flowers</a><a href="offers.html">Offers</a></div>
+        <div><h4>Find us</h4><p>1510 Ocean Parkway<br>Suite C11, Brooklyn, NY 11230</p><a href="https://maps.google.com/?q=1510+Ocean+Parkway+suite+c11+Brooklyn+NY+11230" target="_blank" rel="noopener">Get directions ↗</a></div>
+        <div><h4>Let's talk flowers</h4><p>Weddings, celebrations,<br>and everything in between.</p><a href="mailto:hello@example.com">Email our studio ↗</a></div>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 New York Floral Design Center</span><span>Made with a little love & lots of flowers ✿</span></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
